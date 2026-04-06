@@ -1,0 +1,5 @@
+Criado por:Macro
+
+Repositório original:GitHub
+
+Feito:Visual Studio código C++
